@@ -1,1 +1,1 @@
-# Email-Classifier
+# SMS-Spam-Classifier
